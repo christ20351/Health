@@ -1,7 +1,15 @@
 {
+<<<<<<< HEAD
   "eslint.workingDirectories": [
     {
       "mode": "auto"
     }
   ]
+=======
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  }
+>>>>>>> primary
 }
